@@ -1,0 +1,14 @@
+[
+  {"q":"¿Etiqueta para enlace en HTML?","o":["<link>","<a>","<href>"],"a":1},
+  {"q":"¿Propiedad CSS para color de fondo?","o":["color","background-color","bg"],"a":1},
+  {"q":"¿Hook de estado en React?","o":["useEffect","useState","useRef"],"a":1},
+  {"q":"¿Qué significa HTML?","o":["Hyper Text Markup Language","High Tech Modern Language","Home Tool Markup Language"],"a":0},
+  {"q":"¿Puerto por defecto de HTTP?","o":["80","443","21"],"a":0},
+  {"q":"¿Qué etiqueta se usa para JavaScript?","o":["<js>","<script>","<code>"],"a":1},
+  {"q":"¿Cuál NO es un tipo de dato en JS?","o":["string","float","boolean"],"a":1},
+  {"q":"¿Método para agregar al final de un array?","o":["push()","pop()","shift()"],"a":0},
+  {"q":"¿Qué hace `useEffect`?","o":["Maneja estado","Ejecuta efectos secundarios","Renderiza HTML"],"a":1},
+  {"q":"¿Unidad relativa en CSS?","o":["px","em","cm"],"a":1},
+  {"q":"¿Qué atributo hace un input obligatorio?","o":["required","mandatory","validate"],"a":0},
+  {"q":"¿Qué significa CSS?","o":["Cascading Style Sheets","Computer Style System","Creative Style Syntax"],"a":0}
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "titulo": "Hackathon tecnológico",
+    "fecha": "18 marzo",
+    "img": "assets/evento1.jpg",
+    "desc": "Evento donde estudiantes crean soluciones tecnológicas innovadoras."
+  },
+  {
+    "titulo": "Feria universitaria",
+    "fecha": "21 marzo",
+    "img": "assets/evento2.jpg",
+    "desc": "Espacio para conocer proyectos y servicios."
+  },
+  {
+    "titulo": "Taller de programación",
+    "fecha": "25 marzo",
+    "img": "assets/evento3.jpg",
+    "desc": "Taller enfocado en desarrollar habilidades de programación."
+  }
+]

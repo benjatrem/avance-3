@@ -1,0 +1,20 @@
+[
+  {
+    "curso": "CALCULO I",
+    "detalle": "TAREA: INTEGRALES",
+    "entrega": "16 DE JUNIO",
+    "estado": "disponible"
+  },
+  {
+    "curso": "PROGRAMACION",
+    "detalle": "TAREA: PROYECTO WEB",
+    "entrega": "19 DE JUNIO",
+    "estado": "disponible"
+  },
+  {
+    "curso": "INTRO. ECONOMIA",
+    "detalle": "TAREA: LA INFLACIÓN",
+    "entrega": "4 DE JUNIO",
+    "estado": "vencida"
+  }
+]

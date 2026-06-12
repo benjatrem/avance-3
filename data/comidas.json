@@ -1,0 +1,18 @@
+[
+  {
+    "nombre": "Menú universitario",
+    "precio": "S/11 a 1 min de la FIA"
+  },
+  {
+    "nombre": "Pollería económica",
+    "precio": "S/12 a 4 min"
+  },
+  {
+    "nombre": "Cafetería rápida",
+    "precio": "S/8 a 3 min"
+  },
+  {
+    "nombre": "Sandwiches y jugos",
+    "precio": "S/9 a 4 min"
+  }
+]
